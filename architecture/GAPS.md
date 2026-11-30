@@ -24,3 +24,46 @@ ENTRY_POINT      supply intent_check per regulation from the physics of the situ
                  TAF #73's three-way switch (void / assumed-PROPOSED / baseline) here and run it.
                  Source: method-layer experimental/default-sweep (PR #46), REPORT.md.
 ```
+
+## RSA-INTENT-01, case 1 read (2026-11-30, voice, co-authored)
+
+Case: MN_7080 sewer-connection rule (1985; stated purpose "prevent groundwater
+contamination from improper human waste disposal in high-density populations")
+applied to a homestead at 4 people/km2, groundwater 8 m, 1 ha lot, 720 mm/yr rain,
+composting toilet + graywater. The code reads the purpose as still acting
+(INTENT PRESERVED).
+
+```
+operator reading  [stated] the purpose does not act there as a blanket rule; people
+                  have lived without connected sewers throughout history; on the
+                  reservation there are no sewers, outhouses are in use, some homes
+                  near the casino are connected or run their own septic. Medications
+                  in waste are contamination and a separate question. A rule is needed
+                  where the operator lacks the skill to manage their own waste cycle;
+                  that is the difference.
+missing variable 1  PROPOSED  loading against attenuation: pathogen and nitrogen load per
+                  area per time vs what the site's soil and biota break down. Site terms:
+                  soil type, depth to water table, setback from the nearest well.
+                  Density is a proxy for this, not the quantity.        [DERIVED]
+missing variable 2  PROPOSED  operator skill: whether the people on the site manage the
+                  waste cycle (siting, rotation, composting, return to soil). Unskilled:
+                  load exceeds what they handle and the rule does the handling. Skilled:
+                  the waste becomes soil input and the rule adds cost without lowering
+                  risk.                                         [stated, operator]
+separate measurand  persistent pharmaceuticals: not broken down by either system;
+                  not settled by density or connection.             [DERIVED]
+measurand         at matched density: well-water coliform and nitrate, soil and forest
+                  health, at sites run by skilled vs unskilled operators. Tests whether
+                  skill carries the outcome.                         [PROPOSED]
+evidence anchors  named by the operator; sources below written from memory, VERIFY:
+  terra preta     Amazonian dark earths: anthropogenic soils built over centuries from
+                  charcoal, bone, ash and organic and human waste, still fertile today.
+                  Skill carried across generations, recorded in the soil itself.
+                  (Glaser & Birk 2012, Geochim. Cosmochim. Acta; Lehmann et al. 2003,
+                  "Amazonian Dark Earths" -- VERIFY)
+  Amish           communities living off public sewer under shared practice. Confound to
+                  keep apart: livestock-manure nitrate on farmland is a different load
+                  from household human waste. Don't pool them.       [DERIVED]
+  native cultures communities without sewer access, now and historically. The operator
+                  names her own community as one instance.
+```
