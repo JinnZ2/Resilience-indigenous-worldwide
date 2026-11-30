@@ -67,3 +67,27 @@ evidence anchors  named by the operator; sources below written from memory, VERI
   native cultures communities without sewer access, now and historically. The operator
                   names her own community as one instance.
 ```
+
+## RSA-INTENT-01, case 2 read (2026-11-30, voice, co-authored)
+
+Case: STATE_BRIDGE_PERMIT_LEGACY (1972; stated purpose "ensure load-bearing safety on
+permanent high-traffic vehicular bridges") applied to a community-built 6 m pedestrian
+crossing over a seasonal creek, 14 households, 0 vehicles/day. The code reads the purpose
+as still acting (INTENT PRESERVED).
+
+```
+operator reading  [stated] the load rating is wrong for it: a footbridge cannot put hundreds
+                  of thousands of pounds across on foot, so the rule's load physics does not
+                  act there.
+order of size     a packed crowd on a 6 m span is a few tonnes; a vehicle-bridge rating is
+                  tens of tonnes, moving and repeated.                    [DERIVED, VERIFY figures]
+physics that does act  flood scour at the supports, debris load against the span in high
+                  water, and crowd loading on the deck.                   [DERIVED]
+missing variable 3  PROPOSED  actual load class (pedestrian / vehicle / livestock) read off
+                  the crossing, plus the hydraulic load at the site (flood stage, debris).
+                  Traffic count and span are proxies for this, not the quantity.
+pattern across cases 1-2  [DERIVED] both rules carry their purpose as a proxy (density,
+                  traffic) for a physical load (waste load against attenuation; structural +
+                  hydraulic load); outside the proxy's range the default "purpose still acts"
+                  is the claim the physics has to settle.
+```
