@@ -180,6 +180,8 @@ def audit(reg: Regulation, sit: Situation,
     """
     in_scope = reg.in_scope(sit.conditions)
     exits = reg.scope_exit_signature(sit.conditions)
+    # GAP RSA-INTENT-01 (GAPS.md beside this file): an undeclared intent is read as
+    # True (INTENT PRESERVED), unlabeled. TAF PR #73 tried a void/assumed/baseline switch; not merged.
     intent_applicable = True if intent_check is None else intent_check(reg, sit)
     return ScopeAudit(reg, sit, in_scope, exits, intent_applicable)
 
