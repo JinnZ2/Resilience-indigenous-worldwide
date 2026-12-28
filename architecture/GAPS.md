@@ -35,9 +35,7 @@ composting toilet + graywater. The code reads the purpose as still acting
 
 ```
 operator reading  [stated] the purpose does not act there as a blanket rule; people
-                  have lived without connected sewers throughout history; on the
-                  reservation there are no sewers, outhouses are in use, some homes
-                  near the casino are connected or run their own septic. Medications
+                  have lived without connected sewers throughout history. Medications
                   in waste are contamination and a separate question. A rule is needed
                   where the operator lacks the skill to manage their own waste cycle;
                   that is the difference.
@@ -64,8 +62,7 @@ evidence anchors  named by the operator; sources below written from memory, VERI
   Amish           communities living off public sewer under shared practice. Confound to
                   keep apart: livestock-manure nitrate on farmland is a different load
                   from household human waste. Don't pool them.       [DERIVED]
-  native cultures communities without sewer access, now and historically. The operator
-                  names her own community as one instance.
+  native cultures communities without sewer access, now and historically.
 ```
 
 ## RSA-INTENT-01, case 2 read (2026-11-30, voice, co-authored)
