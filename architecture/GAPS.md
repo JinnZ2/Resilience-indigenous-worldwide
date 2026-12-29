@@ -1,6 +1,6 @@
 # GAPS (regulatory_scope_audit.py)
 
-Status: marked 2026-11-30, co-authored (Claude Opus 5.5 with Kavik). A marked gap, not a finding about any regulation or case. No logic changed.
+Status: marked 2026-11-30, co-authored (Claude Opus 5.5 with JinnZ2). A marked gap, not a finding about any regulation or case. No logic changed.
 
 ```
 GAP_ID           RSA-INTENT-01
