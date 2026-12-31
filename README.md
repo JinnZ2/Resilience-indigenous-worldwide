@@ -21,6 +21,7 @@ Helpful resources
   [JinnZ2/earth-systems-physics/boundary_waters](https://github.com/JinnZ2/earth-systems-physics/tree/main/boundary_waters).
 - [`docs/strategy/`](docs/strategy/) — cross-cutting legal and media
   strategies.
+- [`docs/first-page-for-a-new-ai.md`](docs/first-page-for-a-new-ai.md) — a page to hand an AI before you start: one person's as an example, and an empty one for your own words.
 
 ## Computational modeling: `architecture/`
 
